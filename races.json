@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26T11:09:35.383Z",
+ "updated": "2026-11-26T11:14:38.323Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -62,6 +62,16 @@
    "link": "https://runningwikii.com/entry/2026-mizuno-festa/"
   },
   {
+   "date": "2026-01-10",
+   "name": "2026 MIZUNO FESTA (2일)",
+   "courses": "트라이얼체험",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41222"
+  },
+  {
    "date": "2026-01-11",
    "name": "제18회 의림지삼한초록길알몸마라톤",
    "courses": "7km",
@@ -90,6 +100,16 @@
    "regStart": "2025-11-18",
    "regEnd": "2025-12-02",
    "link": "https://runningwikii.com/entry/2026-korea-snow-trail/"
+  },
+  {
+   "date": "2026-01-18",
+   "name": "2026 코리아 스노우 트레일",
+   "courses": "30k · 13k",
+   "region": "강원",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41208"
   },
   {
    "date": "2026-01-23",
@@ -342,6 +362,16 @@
    "link": "https://runningwikii.com/entry/2026-3-1-run-campaign/"
   },
   {
+   "date": "2026-02-27",
+   "name": "0",
+   "courses": "19K",
+   "region": "전북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41609"
+  },
+  {
    "date": "2026-02-28",
    "name": "3.1절 107주년 기념 제19회 120Km 무박만세걷기",
    "courses": "120km · 60km · 32km · 10km",
@@ -370,6 +400,16 @@
    "regStart": "2025-12-22",
    "regEnd": "2026-01-16",
    "link": "https://runningwikii.com/entry/just-run10-sejong/"
+  },
+  {
+   "date": "2026-02-28",
+   "name": "JUST RUN10 전국 10K 러닝 대회",
+   "courses": "10km · 5km",
+   "region": "세종",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41266"
   },
   {
    "date": "2026-03-01",
@@ -613,13 +653,13 @@
   },
   {
    "date": "2026-03-14",
-   "name": "제1회 보은 보청천마라톤",
+   "name": "2026 금산 인삼 웰빙 마라톤대회",
    "courses": "하프 · 10km · 5km",
-   "region": "충북",
+   "region": "충남",
    "type": "road",
-   "regStart": "2025-11-27",
-   "regEnd": "2026-02-14",
-   "link": "http://mara1080.com/event/0566e5c2-e218-436f-b000-61cb42ab591d"
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41342"
   },
   {
    "date": "2026-03-15",
@@ -770,6 +810,16 @@
    "regStart": "2026-02-10",
    "regEnd": "2026-03-05",
    "link": "https://runningwikii.com/entry/2026-heat-and-run/"
+  },
+  {
+   "date": "2026-03-22",
+   "name": "시흥시 육상연맹 회장배 갯골마라톤",
+   "courses": "10km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41408"
   },
   {
    "date": "2026-03-28",
@@ -982,6 +1032,26 @@
    "link": "https://runningwikii.com/entry/2026-eunpyeong-bukgwangcheon-marathon/"
   },
   {
+   "date": "2026-03-29",
+   "name": "2026년 안양천 벚꽃 마라톤",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41330"
+  },
+  {
+   "date": "2026-03-29",
+   "name": "2026 서울 K-마라톤",
+   "courses": "하프 · 10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41215"
+  },
+  {
    "date": "2026-04-03",
    "name": "2026 장수트레일레이스 Spring with 노스페이스",
    "courses": "70K · 38K-P · 20K · 5K · Vertical · kids",
@@ -1182,6 +1252,36 @@
    "link": "https://runningwikii.com/entry/2026-muhae-run-seoul/"
   },
   {
+   "date": "2026-04-05",
+   "name": "2026 THE RACE SEOUL 21K",
+   "courses": "하프 · 10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41374"
+  },
+  {
+   "date": "2026-04-05",
+   "name": "국립창원대학교와 MBC경남 제2회 벚꽃마라톤",
+   "courses": "10km · 5km",
+   "region": "경남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41362"
+  },
+  {
+   "date": "2026-04-05",
+   "name": "제13회 GIVE N RACE",
+   "courses": "10km · 8Km",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41350"
+  },
+  {
    "date": "2026-04-10",
    "name": "제11회 서울트레일런",
    "courses": "109km · 50km · 30km · 20km · 15km",
@@ -1250,6 +1350,16 @@
    "regStart": "2026-02-05",
    "regEnd": "2026-04-02",
    "link": "https://runningwikii.com/entry/15th-happy-shop-marathon-2026/"
+  },
+  {
+   "date": "2026-04-11",
+   "name": "2026 서울클린뷰티런",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41339"
   },
   {
    "date": "2026-04-12",
@@ -1342,6 +1452,16 @@
    "link": "https://runningwikii.com/entry/2026-hanam-cherry-blossom-marathon/"
   },
   {
+   "date": "2026-04-12",
+   "name": "2026 하남육연 회장기 벚꽃 마라톤",
+   "courses": "10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41436"
+  },
+  {
    "date": "2026-04-17",
    "name": "2026 PLAY TRUE RUN",
    "courses": "GPS아트 · 4.17부문",
@@ -1350,6 +1470,16 @@
    "regStart": "2026-03-23",
    "regEnd": "2026-04-17",
    "link": "https://runningwikii.com/entry/2026-play-true-run/"
+  },
+  {
+   "date": "2026-04-17",
+   "name": "제11회 서울트레일런",
+   "courses": "109.50.30.20.15",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41221"
   },
   {
    "date": "2026-04-18",
@@ -1592,6 +1722,56 @@
    "link": "https://runningwikii.com/entry/gyeonggi-marathon"
   },
   {
+   "date": "2026-04-19",
+   "name": "2026 SKYRUN",
+   "courses": "123층 ·  총 2 · 917개의 계단",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41435"
+  },
+  {
+   "date": "2026-04-19",
+   "name": "제20회 2026 단양팔경마라톤",
+   "courses": "하프 · 10km · 5km · 3km(초등)",
+   "region": "충북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41249"
+  },
+  {
+   "date": "2026-04-19",
+   "name": "제2회 무등산 더블하트 국제 트레일런",
+   "courses": "15km/35km · 51.8km",
+   "region": "광주",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41261"
+  },
+  {
+   "date": "2026-04-19",
+   "name": "2026 THE RACE BUSAN",
+   "courses": "10km",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41373"
+  },
+  {
+   "date": "2026-04-19",
+   "name": "제21회 세종특별자치시 전국복사꽃 마라톤",
+   "courses": "10km · 5km · 학생부5km 초등부 · 학생부5km중.고등부",
+   "region": "세종",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41313"
+  },
+  {
    "date": "2026-04-24",
    "name": "제17회 성지순례 222km 울트라마라톤",
    "courses": "222km · 101km",
@@ -1720,6 +1900,26 @@
    "regStart": "2026-03-16",
    "regEnd": "2026-04-09",
    "link": "https://runningwikii.com/entry/2026-family-run-festa/"
+  },
+  {
+   "date": "2026-04-26",
+   "name": "속리산 문장대 Trail running",
+   "courses": "12km",
+   "region": "충북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41104"
+  },
+  {
+   "date": "2026-04-26",
+   "name": "제4회 아산 이순신 백의종군길 마라톤",
+   "courses": "풀 · 하프 · 10km · 4km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41269"
   },
   {
    "date": "2026-05-02",
@@ -1862,6 +2062,16 @@
    "link": "https://runningwikii.com/entry/2026-kb-star-run/"
   },
   {
+   "date": "2026-05-03",
+   "name": "2026 굽네 오븐런 마라톤대회",
+   "courses": "5km",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41411"
+  },
+  {
    "date": "2026-05-05",
    "name": "포켓몬런 2026 with SK텔레콤",
    "courses": "8km · 5km",
@@ -1970,6 +2180,26 @@
    "regStart": "2026-02-09",
    "regEnd": "2026-03-20",
    "link": "https://runningwikii.com/entry/electric-love-marathon/"
+  },
+  {
+   "date": "2026-05-09",
+   "name": "2026 나는 솔로런",
+   "courses": "10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41461"
+  },
+  {
+   "date": "2026-05-09",
+   "name": "2026 BUSAN 50K",
+   "courses": "50K ·  37K ·  24K · 12K",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41273"
   },
   {
    "date": "2026-05-10",
@@ -2162,6 +2392,26 @@
    "link": "https://runningwikii.com/entry/run-518/"
   },
   {
+   "date": "2026-05-16",
+   "name": "시골스런 - 양주 꿀런",
+   "courses": "5km · 3km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41540"
+  },
+  {
+   "date": "2026-05-16",
+   "name": "2026 철강마라톤",
+   "courses": "10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41489"
+  },
+  {
    "date": "2026-05-17",
    "name": "2026 식품안전 마라톤",
    "courses": "하프 · 10km · 4km",
@@ -2200,6 +2450,16 @@
    "regStart": "2026-04-02",
    "regEnd": "2026-04-24",
    "link": "https://runningwikii.com/entry/2026-gold-rush-race/"
+  },
+  {
+   "date": "2026-05-17",
+   "name": "2026 THE RACE DAEJEON 10K",
+   "courses": "10km",
+   "region": "대전",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41376"
   },
   {
    "date": "2026-05-23",
@@ -2280,6 +2540,26 @@
    "regStart": "2026-05-06",
    "regEnd": "2026-05-07",
    "link": "https://runningwikii.com/entry/hanwhalife-signature-63-run/"
+  },
+  {
+   "date": "2026-05-23",
+   "name": "2026 안양천 장미꽃 축제 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41419"
+  },
+  {
+   "date": "2026-05-23",
+   "name": "2026 GOLD RUSH RACE",
+   "courses": "10km · 08:00 · 11:00",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41502"
   },
   {
    "date": "2026-05-24",
@@ -2412,6 +2692,36 @@
    "link": "https://runningwikii.com/entry/seoul-610-manse-memorial-road/"
   },
   {
+   "date": "2026-05-30",
+   "name": "6.10만세운동 무료 걷기대회(상품권 증정)",
+   "courses": "6.1km내외",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41592"
+  },
+  {
+   "date": "2026-05-30",
+   "name": "서울유아차레이스 with 신한 20+ 뛰어요",
+   "courses": "5km · 걷기 · 달리기",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41501"
+  },
+  {
+   "date": "2026-05-30",
+   "name": "제1회 광주대학교 수직마라톤",
+   "courses": "2.1km+21floors",
+   "region": "광주",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41550"
+  },
+  {
    "date": "2026-05-31",
    "name": "2026 금산월드런마라톤",
    "courses": "하프 · 10km · 5km",
@@ -2480,6 +2790,16 @@
    "regStart": "2026-03-20",
    "regEnd": "2026-05-16",
    "link": "https://runningwikii.com/entry/2026-yeongdeungpogu-championships/"
+  },
+  {
+   "date": "2026-05-31",
+   "name": "2026 THE RACE GWANGJU 10K",
+   "courses": "10km",
+   "region": "광주",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41377"
   },
   {
    "date": "2026-06-05",
@@ -2582,6 +2902,36 @@
    "link": "https://runningwikii.com/entry/namhae-250k/"
   },
   {
+   "date": "2026-06-06",
+   "name": "제9회남한산성 TRAILRUNNING",
+   "courses": "15km · 8km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41160"
+  },
+  {
+   "date": "2026-06-06",
+   "name": "2026 명품-FAAB 한강 브릿지런",
+   "courses": "60km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41573"
+  },
+  {
+   "date": "2026-06-06",
+   "name": "2026 한라산 트레일러닝",
+   "courses": "100km · 100마일 · 50km · 36km ·  10km",
+   "region": "제주",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41507"
+  },
+  {
    "date": "2026-06-07",
    "name": "희망드림 제23회 새벽강변 국제마라톤",
    "courses": "하프 · 10km · 5km · 3km",
@@ -2630,6 +2980,16 @@
    "regStart": "2026-04-09",
    "regEnd": "2026-04-30",
    "link": "https://runningwikii.com/entry/mind-marathon/"
+  },
+  {
+   "date": "2026-06-07",
+   "name": "2026 THE RACE DAEGU 10K",
+   "courses": "10km",
+   "region": "대구",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41375"
   },
   {
    "date": "2026-06-13",
@@ -2772,6 +3132,26 @@
    "link": "https://runningwikii.com/entry/dc-super-hero-run/"
   },
   {
+   "date": "2026-06-13",
+   "name": "2026 강릉옥계헌화로11K Run",
+   "courses": "11km",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41404"
+  },
+  {
+   "date": "2026-06-13",
+   "name": "2026 지중해마을 마라톤",
+   "courses": "5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41520"
+  },
+  {
    "date": "2026-06-14",
    "name": "제22회 영덕 해변 전국마라톤",
    "courses": "하프 · 10km · 5km",
@@ -2832,6 +3212,16 @@
    "link": "https://runningwikii.com/entry/gwangjingu-athletics/"
   },
   {
+   "date": "2026-06-14",
+   "name": "제22회 인천광역시장기 건강달리기",
+   "courses": "10km",
+   "region": "인천",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41553"
+  },
+  {
    "date": "2026-06-20",
    "name": "JUST RUN 10 성남",
    "courses": "10km · 5km",
@@ -2880,6 +3270,16 @@
    "regStart": "2026-04-18",
    "regEnd": "2026-05-31",
    "link": "https://runningwikii.com/entry/wellmade-run/"
+  },
+  {
+   "date": "2026-06-20",
+   "name": "경주 남산트레일런",
+   "courses": "15km · 10km",
+   "region": "경북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=40317"
   },
   {
    "date": "2026-06-21",
@@ -2942,6 +3342,16 @@
    "link": "https://runningwikii.com/entry/spindle-trail-run/"
   },
   {
+   "date": "2026-06-21",
+   "name": "소백산 죽령 TrailRunnig",
+   "courses": "22km",
+   "region": "경북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41218"
+  },
+  {
    "date": "2026-06-27",
    "name": "2026 큰별 나눔 마라톤",
    "courses": "하프 · 10km · 5km",
@@ -2980,6 +3390,16 @@
    "regStart": "2026-06-01",
    "regEnd": "2026-06-19",
    "link": "https://runningwikii.com/entry/muju-berry-road-trail/"
+  },
+  {
+   "date": "2026-06-27",
+   "name": "2026 큰별 하프 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41440"
   },
   {
    "date": "2026-06-28",
@@ -3102,6 +3522,16 @@
    "link": "http://www.nowonmarathon.com"
   },
   {
+   "date": "2026-07-05",
+   "name": "제8회안산인왕산북악산TRAILRUN",
+   "courses": "11km · 11km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41191"
+  },
+  {
    "date": "2026-07-11",
    "name": "JUST RUN 10 광주",
    "courses": "10km · 5km",
@@ -3130,6 +3560,16 @@
    "regStart": "2025-08-04",
    "regEnd": "2026-05-30",
    "link": "https://runningwikii.com/entry/2026-ulneungdo-international-trail/"
+  },
+  {
+   "date": "2026-07-12",
+   "name": "2026 광제산 트레일 런",
+   "courses": "하프 · 10km · 5km",
+   "region": "경남",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41619"
   },
   {
    "date": "2026-07-18",
@@ -3162,6 +3602,16 @@
    "link": "http://mara1080.com/event/e320ef81-c1ba-4939-bc1d-c398e514e920"
   },
   {
+   "date": "2026-07-18",
+   "name": "2026 쿨밸리트레일레이스",
+   "courses": "18K",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41348"
+  },
+  {
    "date": "2026-07-19",
    "name": "제7회 청계산 인릉산 일주 트레일",
    "courses": "13km · 10km",
@@ -3190,6 +3640,26 @@
    "regStart": "2026-04-27",
    "regEnd": "2026-05-31",
    "link": "https://runningwikii.com/entry/coolvalley-trailrace/"
+  },
+  {
+   "date": "2026-07-19",
+   "name": "2026 청계산.인릉산 TrailRunn",
+   "courses": "하프 · 12km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41140"
+  },
+  {
+   "date": "2026-07-19",
+   "name": "제16회 태종대혹서기전국마라톤",
+   "courses": "하프 · 10km · 7km",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41521"
   },
   {
    "date": "2026-07-25",
@@ -3292,6 +3762,36 @@
    "link": "https://runningwikii.com/entry/incheon-night-race/"
   },
   {
+   "date": "2026-08-15",
+   "name": "2026 안양천 달빛 나이트런",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41617"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "2026 INCHEON NIGHT RACE",
+   "courses": "8.15km",
+   "region": "인천",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41678"
+  },
+  {
+   "date": "2026-08-15",
+   "name": "2026 전마협 광복절 무료 초청 마라톤",
+   "courses": "10km · 5km",
+   "region": "대전",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41641"
+  },
+  {
    "date": "2026-08-16",
    "name": "2026Happy700평창대관령전국하프마라톤",
    "courses": "하프 · 10km",
@@ -3330,6 +3830,26 @@
    "regStart": "2026-04-07",
    "regEnd": "2026-05-31",
    "link": "https://runningwikii.com/entry/2026-geumsusan-trail-running/"
+  },
+  {
+   "date": "2026-08-23",
+   "name": "2026 교룡산성 백야드",
+   "courses": "1회전 7K · 6회전 42K",
+   "region": "전북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41786"
+  },
+  {
+   "date": "2026-08-23",
+   "name": "2026대구세계마스터즈 10km대회",
+   "courses": "10km ·  35세이상일반인 · 3000명",
+   "region": "대구",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41500"
   },
   {
    "date": "2026-08-29",
@@ -3390,6 +3910,16 @@
    "regStart": "2026-07-15",
    "regEnd": "2026-08-10",
    "link": "https://runningwikii.com/entry/seongbuk-track-marathon/"
+  },
+  {
+   "date": "2026-08-30",
+   "name": "2026대구세계마스터즈 하프마라톤대회",
+   "courses": "하프 · 35세이상일반인 · 5000명",
+   "region": "대구",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41353"
   },
   {
    "date": "2026-08-31",
@@ -3462,6 +3992,16 @@
    "link": "https://runningwikii.com/entry/ulleungdo-iisun-marathon/"
   },
   {
+   "date": "2026-09-05",
+   "name": "제12회 I LOVE 방송대 마라톤",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41639"
+  },
+  {
    "date": "2026-09-06",
    "name": "제24회 청광종주 의왕대간 트레일",
    "courses": "25km · 14km",
@@ -3532,6 +4072,36 @@
    "link": "https://runningwikii.com/entry/mungyeong-saejae-trail-run/"
   },
   {
+   "date": "2026-09-06",
+   "name": "2026 YTN 서울투어마라톤",
+   "courses": "하프 · 11km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41556"
+  },
+  {
+   "date": "2026-09-06",
+   "name": "제24회 청광종주TRAILRUNNING",
+   "courses": "26km · 14km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41254"
+  },
+  {
+   "date": "2026-09-06",
+   "name": "희망드림 제23회 새벽강변 국제마라톤",
+   "courses": "하프 · 10km · 5km · 3km가족런",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41032"
+  },
+  {
    "date": "2026-09-12",
    "name": "제2회 장수 레드푸드레이스",
    "courses": "16km · 10km · 5km",
@@ -3580,16 +4150,6 @@
    "regStart": "2026-04-13",
    "regEnd": "2026-08-01",
    "link": "https://runningwikii.com/entry/green-umbrella-runway-marathon/"
-  },
-  {
-   "date": "2026-09-12",
-   "name": "2026 장수 레드푸드레이스",
-   "courses": "16km · 10km · 5km",
-   "region": "전북",
-   "type": "road",
-   "regStart": "2026-07-16",
-   "regEnd": "2026-08-31",
-   "link": "https://runningwikii.com/entry/jangsu-redfood-race/"
   },
   {
    "date": "2026-09-12",
@@ -3650,6 +4210,26 @@
    "regStart": "2026-08-10",
    "regEnd": "2026-08-23",
    "link": "https://runningwikii.com/entry/before-sunrise-slow-marathon/"
+  },
+  {
+   "date": "2026-09-12",
+   "name": "히어로 레이스 l 2026 에너지 히어로 레이",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41708"
+  },
+  {
+   "date": "2026-09-12",
+   "name": "제2회 화이트런 생리대 기부마라톤",
+   "courses": "10km · 5km · 걷기",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41549"
   },
   {
    "date": "2026-09-13",
@@ -3740,6 +4320,26 @@
    "regStart": "2026-08-03",
    "regEnd": "2026-08-14",
    "link": "https://runningwikii.com/entry/guro-gu-office-head-anyangcheon-maple-marathon/"
+  },
+  {
+   "date": "2026-09-13",
+   "name": "2026포항이차전지전국마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41652"
+  },
+  {
+   "date": "2026-09-13",
+   "name": "2026 울진금강송힐링마라톤",
+   "courses": "하프 · 10km · 5km · 7인1팀단체전 · 가족4인단체전",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41137"
   },
   {
    "date": "2026-09-19",
@@ -3952,6 +4552,26 @@
    "link": "https://runningwikii.com/entry/ulsan-namgu-short-marathon/"
   },
   {
+   "date": "2026-09-20",
+   "name": "제2회 마포구청장배 마라톤 대회",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41657"
+  },
+  {
+   "date": "2026-09-20",
+   "name": "2026 공주마라톤",
+   "courses": "풀 · 하프 · 10km · 32km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41588"
+  },
+  {
    "date": "2026-10-03",
    "name": "제2회 아산이순신 트레일",
    "courses": "60km · 46km",
@@ -4040,6 +4660,26 @@
    "regStart": "2026-08-18",
    "regEnd": "2026-09-18",
    "link": "https://runningwikii.com/entry/smtown-run-club/"
+  },
+  {
+   "date": "2026-10-03",
+   "name": "제25회 김제새만금 지평선 전국마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "전북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41574"
+  },
+  {
+   "date": "2026-10-03",
+   "name": "2026 이일선마라톤",
+   "courses": "10km · 4.4km걷기",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41707"
   },
   {
    "date": "2026-10-04",
@@ -4132,6 +4772,26 @@
    "link": "https://runningwikii.com/entry/sono-run-trip-gyeongju/"
   },
   {
+   "date": "2026-10-04",
+   "name": "S-OIL과 함께하는 감동의 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41711"
+  },
+  {
+   "date": "2026-10-04",
+   "name": "2026 홍천사랑마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41571"
+  },
+  {
    "date": "2026-10-05",
    "name": "런센스 2026",
    "courses": "10km · 5km",
@@ -4182,6 +4842,16 @@
    "link": "https://runningwikii.com/entry/yangju-globe-amaranth-autumn-festa-marathon/"
   },
   {
+   "date": "2026-10-05",
+   "name": "2026 서울오픈마라톤",
+   "courses": "하프 · 10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41551"
+  },
+  {
    "date": "2026-10-09",
    "name": "제26회 홍성마라톤",
    "courses": "하프 · 10km · 5km · 5km가족런 · 10km 커플런",
@@ -4220,6 +4890,16 @@
    "regStart": "2026-07-08",
    "regEnd": "2026-09-10",
    "link": "https://runningwikii.com/entry/super-blue-marathon-2026/"
+  },
+  {
+   "date": "2026-10-09",
+   "name": "WYD와 함께하는 생명사랑 마라톤/걷기 대회",
+   "courses": "10km · 5km · 5km 걷기",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41656"
   },
   {
    "date": "2026-10-10",
@@ -4340,6 +5020,46 @@
    "regStart": "2026-09-14",
    "regEnd": "2026-09-30",
    "link": "https://runningwikii.com/entry/yeonsu-ggumieumgil-running-race-2026/"
+  },
+  {
+   "date": "2026-10-10",
+   "name": "2026 경포마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41300"
+  },
+  {
+   "date": "2026-10-10",
+   "name": "진안트레일레이스",
+   "courses": "16km · 6km",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41747"
+  },
+  {
+   "date": "2026-10-10",
+   "name": "제5회 무등산지오마라톤",
+   "courses": "하프 · 10km · 5km · 30km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41510"
+  },
+  {
+   "date": "2026-10-10",
+   "name": "제5회 구미시장배 금오산트레일 레이스",
+   "courses": "10km · 18k ·  23k",
+   "region": "경북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41601"
   },
   {
    "date": "2026-10-11",
@@ -4492,6 +5212,16 @@
    "link": "https://runningwikii.com/entry/83-tower-uphill-run-2026/"
   },
   {
+   "date": "2026-10-11",
+   "name": "함께런 러닝 페스티벌",
+   "courses": "10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41852"
+  },
+  {
    "date": "2026-10-17",
    "name": "2026 경포마라톤",
    "courses": "하프 · 10km · 5km",
@@ -4592,6 +5322,46 @@
    "link": "https://runningwikii.com/entry/goodneighbors-race-gwangju-2026/"
   },
   {
+   "date": "2026-10-17",
+   "name": "2026 원주 바람길숲 기부런",
+   "courses": "10km",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41896"
+  },
+  {
+   "date": "2026-10-17",
+   "name": "2026 정선동강 마라톤",
+   "courses": "하프 · 10km · 5km · 커플런 5km · 가족런 5km",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41655"
+  },
+  {
+   "date": "2026-10-17",
+   "name": "2026 억새노을마라톤대회",
+   "courses": "10km · 5km",
+   "region": "광주",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41857"
+  },
+  {
+   "date": "2026-10-17",
+   "name": "2026 경주마라톤",
+   "courses": "풀 · 하프 · 10km",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41587"
+  },
+  {
    "date": "2026-10-18",
    "name": "2026 아시아 오픈 마라톤",
    "courses": "하프 · 10km",
@@ -4660,6 +5430,16 @@
    "regStart": "2026-09-02",
    "regEnd": "2026-09-18",
    "link": "https://runningwikii.com/entry/hanam-dangjeong-marathon/"
+  },
+  {
+   "date": "2026-10-18",
+   "name": "제22회 대구 북구사랑 마라톤",
+   "courses": "10km · 5km",
+   "region": "대구",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41596"
   },
   {
    "date": "2026-10-24",
@@ -4792,6 +5572,36 @@
    "link": "https://runningwikii.com/entry/tour-5k-beach-plogging-mangsang-2026/"
   },
   {
+   "date": "2026-10-24",
+   "name": "Freedom Walk & Run",
+   "courses": "6km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41883"
+  },
+  {
+   "date": "2026-10-24",
+   "name": "2026 제3회 감성런",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41637"
+  },
+  {
+   "date": "2026-10-24",
+   "name": "TOUR 5K & Beach Ploggin망상",
+   "courses": "5km · 2K 플로깅",
+   "region": "강원",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41874"
+  },
+  {
    "date": "2026-10-25",
    "name": "2026 청송사과트레일런",
    "courses": "하프 · 10km · 5km",
@@ -4850,6 +5660,26 @@
    "regStart": "2026-08-19",
    "regEnd": "2026-09-20",
    "link": "https://runningwikii.com/entry/ulsan-run-festa-u-run/"
+  },
+  {
+   "date": "2026-10-25",
+   "name": "K-RUN 챌린지",
+   "courses": "하프 · 10km · 5km · 마니아",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41653"
+  },
+  {
+   "date": "2026-10-25",
+   "name": "제14회 정서진아라뱃길 전국마라톤대회",
+   "courses": "하프 · 10km · 5km",
+   "region": "인천",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41761"
   },
   {
    "date": "2026-10-31",
@@ -4922,6 +5752,26 @@
    "link": "https://runningwikii.com/entry/incheon-night-race-2026/"
   },
   {
+   "date": "2026-10-31",
+   "name": "제2회 성남YMCA 마라톤",
+   "courses": "10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41880"
+  },
+  {
+   "date": "2026-10-31",
+   "name": "2026 당진원런 마라톤",
+   "courses": "10km · 5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41854"
+  },
+  {
    "date": "2026-11-01",
    "name": "2026 JTBC 마라톤 (제마)",
    "courses": "풀 · 10km",
@@ -4960,6 +5810,46 @@
    "regStart": "2026-08-10",
    "regEnd": "2026-10-02",
    "link": "https://runningwikii.com/entry/seoul-donghaeng-marathon/"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "JUSTICE RUN SEOCHO 2026",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41871"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "2026 무안 해안 노을길 걷기 및 마라톤",
+   "courses": "10km · 5km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41638"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "2026 김천전국마라톤대회",
+   "courses": "하프 · 10km · 5km",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41654"
+  },
+  {
+   "date": "2026-11-01",
+   "name": "제21회 울산인권마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "울산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41552"
   },
   {
    "date": "2026-11-06",
@@ -5100,6 +5990,46 @@
    "regStart": "2026-09-21",
    "regEnd": "2026-10-09",
    "link": "https://runningwikii.com/entry/peace-island-prime-minister-cup-marathon-2026/"
+  },
+  {
+   "date": "2026-11-07",
+   "name": "SaveRace 2026",
+   "courses": "10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41819"
+  },
+  {
+   "date": "2026-11-07",
+   "name": "런텐 13차 레이스 JUST RUN10 대전",
+   "courses": "10km · 5km",
+   "region": "대전",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41849"
+  },
+  {
+   "date": "2026-11-07",
+   "name": "제21회 담양메타세쿼이아 마라톤",
+   "courses": "5km · 8km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41886"
+  },
+  {
+   "date": "2026-11-07",
+   "name": "제19회 진해마라톤",
+   "courses": "5km · 11.11km",
+   "region": "경남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41754"
   },
   {
    "date": "2026-11-08",
@@ -5312,6 +6242,16 @@
    "link": "https://runningwikii.com/entry/83tower-uphill-run-challenge-2026/"
   },
   {
+   "date": "2026-11-08",
+   "name": "제5회 거제시체육회장배 거제앵산트레일레이스",
+   "courses": "산악28km/17km · 임도숲길 18km/10km",
+   "region": "경남",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41658"
+  },
+  {
    "date": "2026-11-14",
    "name": "제26회 순천 남승룡마라톤대회",
    "courses": "풀 · 하프 · 10km · 5km",
@@ -5350,6 +6290,46 @@
    "regStart": "2026-09-15",
    "regEnd": "2026-10-25",
    "link": "https://runningwikii.com/entry/retro-run-in-jeungpyeong-2026/"
+  },
+  {
+   "date": "2026-11-14",
+   "name": "서울 빵빵런 2026",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41895"
+  },
+  {
+   "date": "2026-11-14",
+   "name": "제2회 한강 브릿지 런",
+   "courses": "65km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41821"
+  },
+  {
+   "date": "2026-11-14",
+   "name": "제2회 안양천 단풍길 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41760"
+  },
+  {
+   "date": "2026-11-14",
+   "name": "2026 포항마라톤챔피언십",
+   "courses": "10km · 5km",
+   "region": "경북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41528"
   },
   {
    "date": "2026-11-15",
@@ -5542,6 +6522,46 @@
    "link": "https://runningwikii.com/entry/yeonsu-gu-head-songdo-walk-and-run-2026/"
   },
   {
+   "date": "2026-11-15",
+   "name": "우리함께런 with 빗썸나눔",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41902"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "2026 MBN 서울마라톤",
+   "courses": "하프 · 10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41600"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "제4회 영남알프스 전국 하프마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "울산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41565"
+  },
+  {
+   "date": "2026-11-15",
+   "name": "제2회 세종특별자치시 전국 마라톤",
+   "courses": "10km · 5km · 학생부5km 초등부 · 학생부5km중.고등부",
+   "region": "세종",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41602"
+  },
+  {
    "date": "2026-11-21",
    "name": "2026 세정 가을바람 유러닝페스타",
    "courses": "10km · 5km · 10k 커플런 · 10k 단체전(5인1조)",
@@ -5620,6 +6640,46 @@
    "regStart": "2026-11-10",
    "regEnd": "2026-11-16",
    "link": "https://runningwikii.com/entry/2026-hangang-gymrun/"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "2026 서울 라이프마라톤(가을)",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41894"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "천안시장배 대한독립천안트레일런산악등반대회",
+   "courses": "트레일런 14KM",
+   "region": "충남",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41938"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "2026 GETR구미 에코 트레일레이스",
+   "courses": "10km · 21km · 키즈레이스",
+   "region": "경북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41885"
+  },
+  {
+   "date": "2026-11-21",
+   "name": "런텐 14차 레이스 JUST RUN10 대구",
+   "courses": "10km · 5km",
+   "region": "대구",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41868"
   },
   {
    "date": "2026-11-22",
@@ -5710,6 +6770,16 @@
    "regStart": "2026-10-15",
    "regEnd": "2026-11-05",
    "link": "https://runningwikii.com/entry/daegu-mayor-cup-athletics-competition-2026/"
+  },
+  {
+   "date": "2026-11-22",
+   "name": "마르 백야드울트라6",
+   "courses": "풀 · 하프 · 10km · 5km · 6.704km 루프",
+   "region": "제주",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41972"
   },
   {
    "date": "2026-11-28",
@@ -5822,6 +6892,36 @@
    "link": "https://runningwikii.com/entry/seoul-love-marathon-2026/"
   },
   {
+   "date": "2026-11-29",
+   "name": "제9회 광진구청장배 육상대회",
+   "courses": "10km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41898"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "제14회 안중근 평화 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41759"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "2026 천안 희망나눔 마라톤",
+   "courses": "10km · 5km · 3.56KM 걷기",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41741"
+  },
+  {
    "date": "2026-12-05",
    "name": "2026 전국마라톤협회 금산 골드런 마라톤",
    "courses": "5km · 12km",
@@ -5902,6 +7002,26 @@
    "link": "https://runningwikii.com/entry/yu-gwan-sun-peace-marathon-2026/"
   },
   {
+   "date": "2026-12-05",
+   "name": "2026 허그런(HUG RUN)",
+   "courses": "10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41911"
+  },
+  {
+   "date": "2026-12-05",
+   "name": "전국마라톤협회 2026 골드런 레이스",
+   "courses": "하프 · 10km · 5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41833"
+  },
+  {
    "date": "2026-12-06",
    "name": "2026 부산브릿지 마라톤",
    "courses": "풀 · 10km",
@@ -5950,6 +7070,26 @@
    "regStart": "2026-09-22",
    "regEnd": "2026-11-22",
    "link": "https://runningwikii.com/entry/1st-jeongeup-marathon-2026/"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "2026 대전보문산트레일",
+   "courses": "15km · 10km",
+   "region": "대전",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
+  },
+  {
+   "date": "2026-12-06",
+   "name": "2026 화순고인돌마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41923"
   },
   {
    "date": "2026-12-12",
@@ -6072,6 +7212,26 @@
    "link": "https://runningwikii.com/entry/yisunsin-run-festa-2026/"
   },
   {
+   "date": "2026-12-13",
+   "name": "제2회 일자산TRAL RUNNING",
+   "courses": "8km · 4km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41914"
+  },
+  {
+   "date": "2026-12-13",
+   "name": "부산금정산성트레일",
+   "courses": "18km · 10km",
+   "region": "부산",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
+  },
+  {
    "date": "2026-12-19",
    "name": "제2회 청춘 릴레이 마라톤",
    "courses": "하프 · 10km · 5km",
@@ -6110,6 +7270,16 @@
    "regStart": "2026-08-25",
    "regEnd": "2026-12-16",
    "link": "https://runningwikii.com/entry/korea-season-race/"
+  },
+  {
+   "date": "2026-12-27",
+   "name": "경주 통포트레일",
+   "courses": "18km · 10km",
+   "region": "경기",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41787"
   },
   {
    "date": "2027-01-01",
@@ -6300,6 +7470,16 @@
    "regStart": "2026-11-24",
    "regEnd": "2027-01-31",
    "link": "https://runningwikii.com/entry/runten-sejong-10k-2027/"
+  },
+  {
+   "date": "2027-02-27",
+   "name": "희망드림 제24회 동계 국제마라톤대회",
+   "courses": "하프 · 10km · 5km · 32km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41631"
   },
   {
    "date": "2027-02-28",
@@ -6550,6 +7730,16 @@
    "regStart": "2026-11-08",
    "regEnd": "2027-04-30",
    "link": "https://runningwikii.com/entry/39th-jirisan-utmb-2027/"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "소아암환우돕기 제24회 서울시민마라톤",
+   "courses": "하프 · 10km · 5km · 3km걷기",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41967"
   },
   {
    "date": "2027-05-22",
