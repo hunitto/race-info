@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:37:38.784Z",
+ "updated": "2026-11-29T21:39:52.607Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7352,6 +7352,16 @@
    "link": "https://runningwikii.com/entry/polar-bear-marathon-2027/"
   },
   {
+   "date": "2027-01-24",
+   "name": "스노우 트레일 런 태백 2027",
+   "courses": "17k · 30k",
+   "region": "강원",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41996"
+  },
+  {
    "date": "2027-01-30",
    "name": "2027 동계훈련마라톤대회",
    "courses": "32km · 하프 · 10km",
@@ -7592,6 +7602,16 @@
    "link": "https://runningwikii.com/entry/28th-icheon-marathon-2027/"
   },
   {
+   "date": "2027-03-14",
+   "name": "제15회 산불예방 남산 우정마라톤",
+   "courses": "15km · 8km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42002"
+  },
+  {
    "date": "2027-03-20",
    "name": "2027 제11회 포항철강마라톤",
    "courses": "10km · 5km · 5km 학생",
@@ -7642,6 +7662,16 @@
    "link": "https://runningwikii.com/entry/315-marathon-2027/"
   },
   {
+   "date": "2027-04-03",
+   "name": "장수트레일레이스 Spring 노스페이스",
+   "courses": "JTR 70 · JTR 38P",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41997"
+  },
+  {
    "date": "2027-04-04",
    "name": "2027 영주소백산마라톤",
    "courses": "풀 · 하프 · 10km · 5km",
@@ -7690,6 +7720,16 @@
    "regStart": "2026-11-01",
    "regEnd": "2026-12-31",
    "link": "https://runningwikii.com/entry/gijang-bada-marathon-2027/"
+  },
+  {
+   "date": "2027-04-18",
+   "name": "제6회 산악울트라 UTMB,ITRA",
+   "courses": "90km · 38km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41930"
   },
   {
    "date": "2027-04-24",
@@ -7760,6 +7800,46 @@
    "regStart": "2027-01-25",
    "regEnd": "2027-02-26",
    "link": "https://runningwikii.com/entry/hope-dream-dawn-riverside-international-marathon-2027/"
+  },
+  {
+   "date": "2027-07-18",
+   "name": "2027 쿨밸리트레일레이스",
+   "courses": "18km",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42000"
+  },
+  {
+   "date": "2027-08-14",
+   "name": "2027 장수 나이트 트레일",
+   "courses": "38K · 14K",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42001"
+  },
+  {
+   "date": "2027-08-15",
+   "name": "제40회 김완기배 UTMB지리산 종주",
+   "courses": "42km · 40km · 34km · 21km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42003"
+  },
+  {
+   "date": "2027-09-25",
+   "name": "장수트레일레이스 Fall with 노스페이스",
+   "courses": "100km · JTR Miler · JTR 40J",
+   "region": "전북",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41998"
   },
   {
    "date": "2027-09-26",
