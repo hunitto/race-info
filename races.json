@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:34:57.906Z",
+ "updated": "2026-12-02T22:42:08.618Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7627,9 +7627,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "서울",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42010"
+   "regStart": "2026-12-01",
+   "regEnd": "2027-03-07",
+   "link": "https://runningwikii.com/entry/young-race-2027/"
   },
   {
    "date": "2027-03-20",
@@ -7657,9 +7657,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "서울",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42009"
+   "regStart": "2026-12-01",
+   "regEnd": "2027-03-21",
+   "link": "https://runningwikii.com/entry/kim-dae-jung-peace-marathon-2027/"
   },
   {
    "date": "2027-03-27",
@@ -7667,9 +7667,9 @@
    "courses": "풀 · 하프 · 10km · 5km",
    "region": "울산",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42007"
+   "regStart": "2027-01-01",
+   "regEnd": "2027-02-21",
+   "link": "https://runningwikii.com/entry/24th-taehwagang-international-marathon-2027/"
   },
   {
    "date": "2027-03-28",
@@ -7763,6 +7763,16 @@
   },
   {
    "date": "2027-04-18",
+   "name": "2027 나눔 레이스 인 용인",
+   "courses": "15km · 10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "2026-12-01",
+   "regEnd": "2026-12-15",
+   "link": "https://runningwikii.com/entry/nanum-race-in-yongin-2027/"
+  },
+  {
+   "date": "2027-04-18",
    "name": "제6회 산악울트라 UTMB,ITRA",
    "courses": "90km · 38km",
    "region": "서울",
@@ -7770,16 +7780,6 @@
    "regStart": "",
    "regEnd": "",
    "link": "http://www.roadrun.co.kr/schedule/view.php?no=41930"
-  },
-  {
-   "date": "2027-04-18",
-   "name": "2027 나눔 레이스 인 용인",
-   "courses": "10km · 5km · 15km",
-   "region": "경기",
-   "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42008"
   },
   {
    "date": "2027-04-24",
@@ -7867,9 +7867,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "서울",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42011"
+   "regStart": "2026-12-01",
+   "regEnd": "2027-05-16",
+   "link": "https://runningwikii.com/entry/masters-half-marathon-2027/"
   },
   {
    "date": "2027-07-18",
