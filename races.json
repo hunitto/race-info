@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:42:08.618Z",
+ "updated": "2026-12-03T22:35:50.872Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7073,16 +7073,6 @@
   },
   {
    "date": "2026-12-06",
-   "name": "2026 대전보문산트레일",
-   "courses": "15km · 10km",
-   "region": "대전",
-   "type": "trail",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
-  },
-  {
-   "date": "2026-12-06",
    "name": "2026 화순고인돌마라톤",
    "courses": "하프 · 10km · 5km",
    "region": "전남",
@@ -7300,6 +7290,16 @@
    "regStart": "2026-10-28",
    "regEnd": "2026-12-10",
    "link": "https://runningwikii.com/entry/daegu-naked-marathon-2027/"
+  },
+  {
+   "date": "2027-01-09",
+   "name": "2027 서울 불암산트레일",
+   "courses": "12km",
+   "region": "서울",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
   },
   {
    "date": "2027-01-10",
