@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:51:21.095Z",
+ "updated": "2026-12-08T21:49:21.125Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7292,6 +7292,16 @@
    "link": "https://runningwikii.com/entry/daegu-naked-marathon-2027/"
   },
   {
+   "date": "2027-01-04",
+   "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
+   "courses": "팀마라톤1500K",
+   "region": "기타",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42027"
+  },
+  {
    "date": "2027-01-09",
    "name": "2027 서울 불암산트레일",
    "courses": "12km",
@@ -7450,6 +7460,16 @@
    "regStart": "2026-11-20",
    "regEnd": "2027-02-20",
    "link": "https://runningwikii.com/entry/jeonmahyeop-cheongju-musimcheon-noeul-marathon-2027/"
+  },
+  {
+   "date": "2027-02-20",
+   "name": "2027 낭만러너마라톤",
+   "courses": "하프 · 10km · 5km · 32 km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41960"
   },
   {
    "date": "2027-02-21",
