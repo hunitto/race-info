@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:49:21.125Z",
+ "updated": "2026-12-10T09:13:18.241Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -6032,6 +6032,16 @@
    "link": "http://www.roadrun.co.kr/schedule/view.php?no=41754"
   },
   {
+   "date": "2026-11-07",
+   "name": "평화의섬 2026 국무총리기 생활체육구간마라톤",
+   "courses": "구간마라톤",
+   "region": "제주",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41889"
+  },
+  {
    "date": "2026-11-08",
    "name": "2026 양산 배내골 애플 런",
    "courses": "10km · 5km",
@@ -6773,6 +6783,16 @@
   },
   {
    "date": "2026-11-22",
+   "name": "부산항일학생의거86주년 부산시민이어달리기",
+   "courses": "이어달리기16키로",
+   "region": "부산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41908"
+  },
+  {
+   "date": "2026-11-22",
    "name": "마르 백야드울트라6",
    "courses": "풀 · 하프 · 10km · 5km · 6.704km 루프",
    "region": "제주",
@@ -7203,6 +7223,16 @@
   },
   {
    "date": "2026-12-13",
+   "name": "부산금정산성트레일",
+   "courses": "18km",
+   "region": "부산",
+   "type": "trail",
+   "regStart": "2026-08-15",
+   "regEnd": "2026-12-12",
+   "link": "https://runningwikii.com/entry/busan-geumjeongsanseong-trail-2026/"
+  },
+  {
+   "date": "2026-12-13",
    "name": "제2회 일자산TRAL RUNNING",
    "courses": "8km · 4km",
    "region": "서울",
@@ -7210,16 +7240,6 @@
    "regStart": "",
    "regEnd": "",
    "link": "http://www.roadrun.co.kr/schedule/view.php?no=41914"
-  },
-  {
-   "date": "2026-12-13",
-   "name": "부산금정산성트레일",
-   "courses": "18km · 10km",
-   "region": "부산",
-   "type": "trail",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
   },
   {
    "date": "2026-12-19",
@@ -7264,12 +7284,12 @@
   {
    "date": "2026-12-27",
    "name": "경주 통포트레일",
-   "courses": "18km · 10km",
-   "region": "경기",
+   "courses": "18km",
+   "region": "경북",
    "type": "trail",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41787"
+   "regStart": "2026-08-29",
+   "regEnd": "2026-12-26",
+   "link": "https://runningwikii.com/entry/gyeongju-tongpo-trail-2026/"
   },
   {
    "date": "2027-01-01",
@@ -7294,12 +7314,12 @@
   {
    "date": "2027-01-04",
    "name": "2027 네버스탑 1500K 돌파 팀 마라톤",
-   "courses": "팀마라톤1500K",
-   "region": "기타",
+   "courses": "팀 마라톤 1500K",
+   "region": "전국",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42027"
+   "regStart": "2026-12-08",
+   "regEnd": "2026-12-31",
+   "link": "https://runningwikii.com/entry/neverstop-1500k-2027/"
   },
   {
    "date": "2027-01-09",
@@ -7464,12 +7484,12 @@
   {
    "date": "2027-02-20",
    "name": "2027 낭만러너마라톤",
-   "courses": "하프 · 10km · 5km · 32 km",
+   "courses": "하프 · 10km · 5km · 32km",
    "region": "서울",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41960"
+   "regStart": "2026-11-04",
+   "regEnd": "2027-02-14",
+   "link": "https://runningwikii.com/entry/nangman-runner-marathon-2027/"
   },
   {
    "date": "2027-02-21",
@@ -7480,6 +7500,16 @@
    "regStart": "2026-09-17",
    "regEnd": "2026-12-31",
    "link": "https://runningwikii.com/entry/cheongju-musimcheon-today-marathon-2027/"
+  },
+  {
+   "date": "2027-02-21",
+   "name": "2027 고구려마라톤",
+   "courses": "풀 · 하프 · 10km · 32Km 코스",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42035"
   },
   {
    "date": "2027-02-27",
@@ -7580,6 +7610,16 @@
    "regStart": "2026-10-06",
    "regEnd": "2027-03-01",
    "link": "https://runningwikii.com/entry/mtn-samiljeol-marathon-2027/"
+  },
+  {
+   "date": "2027-03-06",
+   "name": "2027 안양천 새봄맞이 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42039"
   },
   {
    "date": "2027-03-07",
@@ -7812,6 +7852,26 @@
    "link": "https://runningwikii.com/entry/yangcheon-marathon/"
   },
   {
+   "date": "2027-04-10",
+   "name": "제23회 청남대울트라마라톤대회",
+   "courses": "100km",
+   "region": "충북",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42034"
+  },
+  {
+   "date": "2027-04-10",
+   "name": "2027 월드런 마라톤 페스타",
+   "courses": "풀 · 하프 · 10km · 5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42040"
+  },
+  {
    "date": "2027-04-11",
    "name": "2027 인천k-마라톤",
    "courses": "풀 · 10km · 5km",
@@ -7820,6 +7880,16 @@
    "regStart": "2026-11-10",
    "regEnd": "2026-11-30",
    "link": "https://runningwikii.com/entry/incheon-k-marathon/"
+  },
+  {
+   "date": "2027-04-11",
+   "name": "제2회 안양천 벚꽃 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42037"
   },
   {
    "date": "2027-04-17",
@@ -7920,6 +7990,16 @@
    "regStart": "2026-12-01",
    "regEnd": "2027-04-30",
    "link": "https://runningwikii.com/entry/geumgang-ultra-marathon-2027/"
+  },
+  {
+   "date": "2027-05-22",
+   "name": "제2회 안양천 장미꽃 축제 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42038"
   },
   {
    "date": "2027-05-23",
