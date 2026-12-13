@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:53:50.586Z",
+ "updated": "2026-12-13T08:59:28.476Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7452,6 +7452,16 @@
    "link": "https://runningwikii.com/entry/choco-run-2027/"
   },
   {
+   "date": "2027-02-14",
+   "name": "2027 대구 붕어빵트레일",
+   "courses": "22km · 10km",
+   "region": "대구",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
+  },
+  {
    "date": "2027-02-20",
    "name": "2027 전마협 청주 무심천 투데이 마라톤",
    "courses": "하프 · 10km · 5km",
@@ -7900,6 +7910,16 @@
    "regStart": "2026-12-09",
    "regEnd": "2027-04-04",
    "link": "https://runningwikii.com/entry/anyangcheon-cherry-blossom-marathon-2027/"
+  },
+  {
+   "date": "2027-04-11",
+   "name": "2027 고래마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "울산",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42041"
   },
   {
    "date": "2027-04-17",
