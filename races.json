@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:22:29.155Z",
+ "updated": "2026-12-15T15:17:24.924Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7367,9 +7367,9 @@
    "courses": "20km · 12km",
    "region": "광주",
    "type": "trail",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41642"
+   "regStart": "2026-12-06",
+   "regEnd": "2027-01-16",
+   "link": "https://runningwikii.com/entry/gwangju-mudeungsan-trail-2027/"
   },
   {
    "date": "2027-01-22",
@@ -7457,9 +7457,9 @@
    "courses": "22km · 10km",
    "region": "대구",
    "type": "trail",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=41744"
+   "regStart": "2026-12-01",
+   "regEnd": "2027-02-13",
+   "link": "https://runningwikii.com/entry/daegu-bungeoppang-trail-2027/"
   },
   {
    "date": "2027-02-20",
@@ -7752,6 +7752,16 @@
    "link": "https://runningwikii.com/entry/steelrun-2027/"
   },
   {
+   "date": "2027-03-20",
+   "name": "제17회 여의도 벚꽃 마라톤대회",
+   "courses": "하프 · 10km · 5km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "2026-12-16",
+   "regEnd": "2027-02-22",
+   "link": "https://runningwikii.com/entry/yeouido-cherry-blossom-marathon-2027/"
+  },
+  {
    "date": "2027-03-21",
    "name": "2027 서울마라톤",
    "courses": "풀 · 10km",
@@ -7917,9 +7927,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "울산",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42041"
+   "regStart": "2026-12-21",
+   "regEnd": "2027-04-11",
+   "link": "https://runningwikii.com/entry/ulsan-whale-marathon-2027/"
   },
   {
    "date": "2027-04-17",
@@ -7982,6 +7992,26 @@
    "link": "https://runningwikii.com/entry/315-marathon-2027/"
   },
   {
+   "date": "2027-04-25",
+   "name": "제25회 울산커플마라톤",
+   "courses": "10km · 5km",
+   "region": "울산",
+   "type": "road",
+   "regStart": "2027-01-06",
+   "regEnd": "2027-02-14",
+   "link": "https://runningwikii.com/entry/ulsan-couple-marathon-2027/"
+  },
+  {
+   "date": "2027-05-08",
+   "name": "제20회 대전한밭 울트라마라톤",
+   "courses": "100km · 50km",
+   "region": "대전",
+   "type": "road",
+   "regStart": "2026-12-22",
+   "regEnd": "2027-04-16",
+   "link": "https://runningwikii.com/entry/daejeon-hanbat-ultra-marathon-2027/"
+  },
+  {
    "date": "2027-05-16",
    "name": "소아암환우돕기 제24회 서울시민마라톤",
    "courses": "하프 · 10km · 5km · 3km 걷기",
@@ -8000,6 +8030,26 @@
    "regStart": "2026-11-08",
    "regEnd": "2027-04-30",
    "link": "https://runningwikii.com/entry/39th-jirisan-utmb-2027/"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "2027 울산 런 페스타 (U-RUN)",
+   "courses": "하프 · 10km · 5km",
+   "region": "울산",
+   "type": "road",
+   "regStart": "2026-12-22",
+   "regEnd": "2027-05-15",
+   "link": "https://runningwikii.com/entry/ulsan-run-festa-2027/"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "2027 선문대 희망나눔 마라톤",
+   "courses": "10km · 5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "2026-12-15",
+   "regEnd": "2027-04-30",
+   "link": "https://runningwikii.com/entry/sunmoon-hope-sharing-marathon-2027/"
   },
   {
    "date": "2027-05-16",
