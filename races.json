@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:17:24.924Z",
+ "updated": "2026-12-16T09:26:46.150Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -8050,6 +8050,16 @@
    "regStart": "2026-12-15",
    "regEnd": "2027-04-30",
    "link": "https://runningwikii.com/entry/sunmoon-hope-sharing-marathon-2027/"
+  },
+  {
+   "date": "2027-05-16",
+   "name": "2027 아산 이봉주 희망나눔 마라톤",
+   "courses": "10km · 5km",
+   "region": "충남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42044"
   },
   {
    "date": "2027-05-16",
