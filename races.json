@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:26:46.150Z",
+ "updated": "2026-12-17T01:42:57.863Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7942,6 +7942,16 @@
    "link": "https://runningwikii.com/entry/mountain-ultra-2027/"
   },
   {
+   "date": "2027-04-17",
+   "name": "2027 무안 해안 노을길 걷기 및 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "전남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42050"
+  },
+  {
    "date": "2027-04-18",
    "name": "제9회 오션뷰 기장바다마라톤",
    "courses": "하프 · 10km · 3km 슬로우조깅",
@@ -7972,6 +7982,16 @@
    "link": "https://runningwikii.com/entry/mudeungsan-double-heart-trailrun-2027/"
   },
   {
+   "date": "2027-04-18",
+   "name": "2027 송도이봉주 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "인천",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42049"
+  },
+  {
    "date": "2027-04-24",
    "name": "2027 강릉 옥계헌화로11k RUN",
    "courses": "5km · 11k-개인 · 11k-커플런(2인-남,여)",
@@ -8000,6 +8020,16 @@
    "regStart": "2027-01-06",
    "regEnd": "2027-02-14",
    "link": "https://runningwikii.com/entry/ulsan-couple-marathon-2027/"
+  },
+  {
+   "date": "2027-05-02",
+   "name": "제5회 덕유산 육십령 구천동종주",
+   "courses": "33km",
+   "region": "경남",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42028"
   },
   {
    "date": "2027-05-08",
@@ -8043,23 +8073,13 @@
   },
   {
    "date": "2027-05-16",
-   "name": "2027 선문대 희망나눔 마라톤",
+   "name": "2027 아산 이봉주 희망나눔 마라톤",
    "courses": "10km · 5km",
    "region": "충남",
    "type": "road",
    "regStart": "2026-12-15",
    "regEnd": "2027-04-30",
    "link": "https://runningwikii.com/entry/sunmoon-hope-sharing-marathon-2027/"
-  },
-  {
-   "date": "2027-05-16",
-   "name": "2027 아산 이봉주 희망나눔 마라톤",
-   "courses": "10km · 5km",
-   "region": "충남",
-   "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42044"
   },
   {
    "date": "2027-05-16",
