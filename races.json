@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:44:29.196Z",
+ "updated": "2026-12-21T00:13:17.896Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -8022,6 +8022,16 @@
    "link": "https://runningwikii.com/entry/songdo-lee-bong-ju-marathon-2027/"
   },
   {
+   "date": "2027-04-23",
+   "name": "제18회 성지순례222 울트라마라톤",
+   "courses": "222K · 103K",
+   "region": "서울",
+   "type": "road",
+   "regStart": "2027-01-10",
+   "regEnd": "2027-03-31",
+   "link": "https://runningwikii.com/entry/holy-land-pilgrimage-ultra-marathon-2027/"
+  },
+  {
    "date": "2027-04-24",
    "name": "2027 강릉 옥계헌화로11k RUN",
    "courses": "5km · 11k-개인 · 11k-커플런(2인-남,여)",
@@ -8034,12 +8044,12 @@
   {
    "date": "2027-04-24",
    "name": "2027 서천마라톤",
-   "courses": "하프 · 10km · 5km · 3km가족런",
+   "courses": "하프 · 10km · 5km · 3km 가족런",
    "region": "충남",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42055"
+   "regStart": "2026-12-22",
+   "regEnd": "2027-02-28",
+   "link": "https://runningwikii.com/entry/seocheon-marathon-2027/"
   },
   {
    "date": "2027-04-25",
