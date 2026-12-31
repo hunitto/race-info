@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:46:17.141Z",
+ "updated": "2026-12-31T01:30:10.045Z",
  "races": [
   {
    "date": "2026-01-01",
@@ -7412,16 +7412,6 @@
    "link": "https://runningwikii.com/entry/polar-bear-marathon-2027/"
   },
   {
-   "date": "2027-01-23",
-   "name": "2027 똥바람 알통구보대회",
-   "courses": "6.32km",
-   "region": "강원",
-   "type": "road",
-   "regStart": "2026-12-24",
-   "regEnd": "2027-01-15",
-   "link": "https://runningwikii.com/entry/cheorwon-altong-gubo-winter-run-2027/"
-  },
-  {
    "date": "2027-01-24",
    "name": "스노우 트레일 런 태백 2027",
    "courses": "30km · 17km",
@@ -7457,9 +7447,9 @@
    "courses": "6.32km",
    "region": "강원",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42064"
+   "regStart": "2026-12-24",
+   "regEnd": "2027-01-15",
+   "link": "https://runningwikii.com/entry/cheorwon-altong-gubo-winter-run-2027/"
   },
   {
    "date": "2027-01-31",
@@ -7660,16 +7650,6 @@
    "regStart": "2026-12-24",
    "regEnd": "2027-02-27",
    "link": "https://runningwikii.com/entry/busan-hoedongho-trail-2027/"
-  },
-  {
-   "date": "2027-02-28",
-   "name": "2027 이순신 기부런 페스타",
-   "courses": "10km · 5km · 걷기",
-   "region": "충남",
-   "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42077"
   },
   {
    "date": "2027-03-01",
@@ -8137,9 +8117,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "대구",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42070"
+   "regStart": "2027-01-20",
+   "regEnd": "2027-02-26",
+   "link": "https://runningwikii.com/entry/yeongnamilbo-half-marathon-2027/"
   },
   {
    "date": "2027-04-17",
@@ -8180,6 +8160,16 @@
    "regStart": "2026-12-21",
    "regEnd": "2027-03-31",
    "link": "https://runningwikii.com/entry/asan-sinjeongho-trail-run-2027/"
+  },
+  {
+   "date": "2027-04-17",
+   "name": "제4회 아산신정호 울트라 트레일런",
+   "courses": "100km · 45km · 25km",
+   "region": "충남",
+   "type": "trail",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42068"
   },
   {
    "date": "2027-04-18",
@@ -8287,9 +8277,9 @@
    "courses": "하프 · 10km · 5km",
    "region": "경북",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42071"
+   "regStart": "2027-01-27",
+   "regEnd": "2027-03-05",
+   "link": "https://runningwikii.com/entry/andong-nakdonggang-marathon-2027/"
   },
   {
    "date": "2027-05-02",
@@ -8330,6 +8320,16 @@
    "regStart": "2026-12-22",
    "regEnd": "2027-04-09",
    "link": "https://runningwikii.com/entry/muuido-international-trail-run-2027/"
+  },
+  {
+   "date": "2027-05-15",
+   "name": "FAAB 한강 브릿지런",
+   "courses": "65km",
+   "region": "서울",
+   "type": "road",
+   "regStart": "",
+   "regEnd": "",
+   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42079"
   },
   {
    "date": "2027-05-16",
@@ -8572,6 +8572,16 @@
    "link": "https://runningwikii.com/entry/yisunsin-trail-run/"
   },
   {
+   "date": "2027-09-26",
+   "name": "제20회 가평자라섬 전국 마라톤",
+   "courses": "하프 · 10km · 5km",
+   "region": "경기",
+   "type": "road",
+   "regStart": "2027-03-08",
+   "regEnd": "2027-05-31",
+   "link": "https://runningwikii.com/entry/gapyeong-jarasum-marathon-2027/"
+  },
+  {
    "date": "2027-10-09",
    "name": "제7회 천안삼거리 흥타령울트라마라톤",
    "courses": "100km · 60km",
@@ -8584,12 +8594,12 @@
   {
    "date": "2027-10-09",
    "name": "이봉주 보스턴제패기념 제27회 홍성마라톤",
-   "courses": "하프 · 10km · 5km · 10km커플런",
+   "courses": "하프 · 10km · 5km · 10km 커플런",
    "region": "충남",
    "type": "road",
-   "regStart": "",
-   "regEnd": "",
-   "link": "http://www.roadrun.co.kr/schedule/view.php?no=42076"
+   "regStart": "2027-03-02",
+   "regEnd": "2027-04-13",
+   "link": "https://runningwikii.com/entry/hongseong-marathon-2027/"
   },
   {
    "date": "2027-10-16",
